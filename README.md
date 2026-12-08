@@ -62,7 +62,7 @@ int main() {
 ```
 # OUTPUT
 
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/73e98863-a35b-4033-8be8-604ebdf55457" />
+<img width="1135" height="475" alt="image" src="https://github.com/user-attachments/assets/827a1597-bc76-4ff0-a9e2-752f3a32bd9c" />
 
 # Result
 The back end of the compiler is implemented successfully, and the output is verified.
